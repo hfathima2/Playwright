@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+#playwright
+test-results/
+playwright-report/
+
+#logs
+
+logs
+*.logs
+npm-debug.log*
+
+#Environment variables
+.Environment
+
+#Build output
+dist/
+build/
