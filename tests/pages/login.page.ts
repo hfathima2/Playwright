@@ -8,7 +8,7 @@ export class loginpage{
     constructor(private page: Page) {
         this.usernmae = this.page.locator("#username");
         this.password = this.page.locator("#password");
-        this.loginButton = this.page.getByRole("button", {name: "Login"});
+        this.loginButton = this.page.locator("#login-btn");
     }
 
     async loginfunction(url: string, username: string, password: string){
